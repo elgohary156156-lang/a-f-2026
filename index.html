@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Do not open until 2027</title>
+<meta property="og:title" content="Do not open until 2027">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 28C2 18 4 6 11 6c3 0 5 3 5 3s2-3 5-3c7 0 9 12-5 22z' fill='%23d93d6d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lily+Script+One&family=Playpen+Sans+Arabic:wght@400;600&family=Readex+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbf4ef;--blush:#f8dfe1;--pink:#f29cb3;--hot:#d93d6d;--wine:#5a1730}
+*{box-sizing:border-box;margin:0}
+html{background:var(--paper)}
+body{font-family:"Readex Pro",sans-serif;font-weight:300;color:var(--wine);line-height:1.8;overflow-x:hidden}
+body.locked{overflow:hidden;height:100svh}
+#tag{position:absolute;left:50%;top:max(67%,calc(42% + 150px));transform:translateX(-50%) rotate(-2deg);transform-origin:50% -60px;width:min(82vw,350px);background:#fffdfb;border:2px solid #f29cb3;border-radius:14px;padding:16px 16px 18px;text-align:center;box-shadow:0 14px 34px -14px #5a173077;transition:transform .7s cubic-bezier(.6,-.3,.6,1),opacity .5s;cursor:default}
+#tag.no{animation:no .45s}@keyframes no{25%{transform:translateX(-50%) rotate(5deg)}60%{transform:translateX(-50%) rotate(-7deg)}}
+.unlocked #tag{transform:translate(-50%,60vh) rotate(18deg);opacity:0;pointer-events:none}
+#tag b{display:block;font:400 1.55rem/1.25 "Lily Script One",cursive}
+#cd{display:flex;justify-content:center;gap:12px;margin-top:8px;direction:ltr}#cd span{min-width:52px;font-size:.78rem;line-height:1.3}#cd i{display:block;font:400 2.1rem/1.15 "Lily Script One",cursive;color:var(--hot);font-variant-numeric:tabular-nums}
+#pw{font:400 2rem/1 "Lily Script One",cursive;letter-spacing:.35em;text-indent:.35em;width:190px;margin-top:10px;padding:10px 0;text-align:center;color:var(--hot);background:#fbf4ef;border:2px solid #f2c5ce;border-radius:10px;outline-color:var(--hot)}
+#msg{min-height:1.4em;font-size:.9rem;margin:6px auto 0}#pull{visibility:hidden}.unlocked #pull{visibility:visible}
+#gift{position:fixed;inset:0;z-index:10;perspective:1300px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.flap{position:absolute;top:0;bottom:0;width:50.2%;background:var(--paper);transition:transform 1.5s cubic-bezier(.7,0,.2,1)}
+.flap.a{left:0;transform-origin:left}
+.flap.b{right:0;transform-origin:right}
+.flap::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#f0b9c5 1.6px,transparent 2px);background-size:34px 34px;opacity:.55}
+#wrap{position:absolute;inset:0;width:100%;height:100%;transition:opacity .9s .5s}
+#gift.open{pointer-events:none}
+#pull{position:absolute;bottom:max(6svh,30px);right:50%;margin-right:44px;border:0;background:none;color:var(--wine);
+  white-space:nowrap;font:400 clamp(1.15rem,5.2vw,1.8rem)/1.5 "Lily Script One",cursive;cursor:pointer;padding:8px;transition:opacity .4s}
+#pull:focus-visible{outline:2px solid var(--hot);outline-offset:4px}
+</style>
+</head>
+<body class="locked">
+<div id="gift">
+  <div class="flap a"></div><div class="flap b"></div>
+  <canvas id="wrap" aria-hidden="true"></canvas>
+  <div id="tag"><b id="tl">Do not open until 2027</b><div id="cd"><span><i>0</i>days</span><span><i>0</i>hours</span><span><i>0</i>min</span><span><i>0</i>sec</span></div><div id="ask" hidden><input id="pw" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="Password"></div><p id="msg" role="status"></p></div>
+</div>
+<script>
+(()=>{
+const CFG={"open":1798754400000,"iter":600000,"salt":"ZpyBd77zm1dHcFe4ZT7yjA==","check":"WGHlEKZS5OVMHqtwFennY3cyH3FocMCLLx7Jmtht","tl":"-----BEGIN AGE ENCRYPTED FILE-----\nYWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IHRsb2NrIDM1MzE3MDEyIDUyZGI5YmE3\nMGUwY2MwZjZlYWY3ODAzZGQwNzQ0N2ExZjU0Nzc3MzVmZDNmNjYxNzkyYmE5NDYw\nMGM4NGU5NzEKaWkvaUQ4OXA4U0dkdXlyU3p0ak82Vjk1aHBTWEV6aW1vMkovZzV1\nTDYwRzNCQ1dZU2hSRVdqK0k4U1hyM2ZEZwpGTVNta2FBZ2cwd0Nib05nVTJWSlIr\neldGQXFXSVlOZm5ZSWFVdnBtcmVLaUlKbkQyV0FHbWQwbU84Z282YmxPCjl4TkFi\naVhadGFJTm83WlJkSjlpNHM4Vzc5cFVOTi9iLzhvd3BxRnl1eUUKLS0tIEF6RkJ1\ncFRtSzdTNnZ3eFcyeHh3UHpxck9VN240ZTZ6b3VNY0lTdGR2OFUKRcIRhRjwko7e\nRKXvz62bRbgiPDgWz8ogHSGtYsHaXf6OlxP8eXr4qqNvd/zzEZIE/hEcg+GyCDtT\n4Ah+p9ugUA==\n-----END AGE ENCRYPTED FILE-----\n"};
+const $=s=>document.querySelector(s),clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),mix=(a,b,t)=>a+(b-a)*t;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,gc=$('#wrap'),gx=gc.getContext('2d'),gift=$('#gift'),tag=$('#tag');
+let W,H,D,BW,pull=0,drag=null,gone=false,busy=false;
+const FD=[214,72,112],FL=[250,176,194],BD=[166,38,80],BL=[218,92,130];
+const mix3=(a,b,t)=>a.map((v,i)=>mix(v,b[i],t));
+// كل نقطة {x,y,w,a}: a زاوية عرض الشريطة. لما الاتجاه يوازي العرض الشريطة بتتني لوحدها
+function strip(c,p,i0=0,i1=p.length-1){
+  for(let i=i0;i<i1;i++){
+    const A=p[i],B=p[i+1];
+    let tx=B.x-A.x,ty=B.y-A.y; const L=Math.hypot(tx,ty)||1; tx/=L;ty/=L;
+    if(A.w<4){c.strokeStyle='#d2486f';c.lineWidth=Math.max(1.3,A.w);c.beginPath();c.moveTo(A.x,A.y);c.lineTo(B.x,B.y);c.stroke();continue}
+    const ax=Math.cos(A.a)*A.w/2,ay=Math.sin(A.a)*A.w/2,bx=Math.cos(B.a)*B.w/2,by=Math.sin(B.a)*B.w/2;
+    const k=Math.cos(A.a)*ty-Math.sin(A.a)*tx, m=Math.abs(k), front=k>0;
+    const quad=(u,v)=>{c.beginPath();c.moveTo(A.x+ax*u,A.y+ay*u);c.lineTo(B.x+bx*u,B.y+by*u);c.lineTo(B.x+bx*v,B.y+by*v);c.lineTo(A.x+ax*v,A.y+ay*v);c.closePath()};
+    const s=clamp(Math.pow(m,1.4)*.85+.12*Math.sin(m*9));
+    const base=front?mix3(FD,FL,s):mix3(BD,BL,s), hi=mix3(base,[255,240,240],(front?.34:.14)*m), lo=mix3(base,[130,20,60],.15*m);
+    c.lineWidth=.8;
+    for(const[u,v,q]of[[-1,-.86,lo],[-.86,-.55,base],[-.55,-.1,hi],[-.1,.86,base],[.86,1,lo]]){
+      c.fillStyle=c.strokeStyle='rgb('+q.map(Math.round)+')';quad(u,v);c.fill();c.stroke()}
+  }
+}
+const bez=(a,b,c,d,n,A0,A1,w,out)=>{for(let i=0;i<=n;i++){const t=i/n,u=1-t;
+  out.push({x:u*u*u*a[0]+3*u*u*t*b[0]+3*u*t*t*c[0]+t*t*t*d[0],y:u*u*u*a[1]+3*u*u*t*b[1]+3*u*t*t*c[1]+t*t*t*d[1],w,a:mix(A0,A1,t)})}};
+function loop(cx,cy,R,side,w,out=[]){
+  const P=(x,y)=>[cx+side*x*R,cy+y*R], v=side<0?1.75:1.39;
+  bez(P(0,0),P(.45,-.62),P(1.1,-.86),P(1.16,-.2),26,v,v,w,out);
+  bez(P(1.16,-.2),P(1.2,.42),P(.5,.3),P(0,0),26,v,v,w,out);
+  return out;
+}
+function knot(c,x,y,w){
+  c.save();c.translate(x,y);
+  const g=c.createLinearGradient(-w*.5,0,w*.5,0);
+  g.addColorStop(0,'#c93f6b');g.addColorStop(.38,'#fbb9c8');g.addColorStop(.6,'#ee86a2');g.addColorStop(1,'#bd345f');
+  c.shadowColor='#5a173055';c.shadowBlur=10;c.shadowOffsetY=3;
+  c.fillStyle=g;c.beginPath();c.roundRect(-w*.46,-w*.5,w*.92,w,w*.26);c.fill();c.restore();
+}
+
+function size(){W=document.documentElement.clientWidth;H=innerHeight;D=Math.min(devicePixelRatio||1,2);BW=clamp(W*.085,30,58);gc.width=W*D;gc.height=H*D}
+function draw(ms){if(gone)return;requestAnimationFrame(draw);const t=ms/1000;if(!drag)pull*=.86;
+  gx.setTransform(D,0,0,D,0,0);gx.clearRect(0,0,W,H);
+  const cx=W/2,cy=H*.42,R=Math.min(W*.36,250),w=BW*1.15;
+  const line=(x0,y0,x1,y1,a,ww=w)=>{const n=40,o=[];for(let i=0;i<=n;i++)o.push({x:mix(x0,x1,i/n),y:mix(y0,y1,i/n),w:ww,a});return o};
+  gx.save();gx.shadowColor='#5a17301f';gx.shadowBlur=8;gx.shadowOffsetY=3;strip(gx,line(W+10,cy,-10,cy,Math.PI/2));gx.restore();
+  strip(gx,line(cx,-10,cx,H+10,0,BW));
+  const k=1-clamp(pull/.82),br=1+(calm?0:Math.sin(t*1.8)*.012);
+  const tail=(side,len)=>{const o=[];bez([cx,cy],[cx+side*R*.2,cy+R*.35],[cx+side*R*.62,cy+R*.5*len],[cx+side*R*.5,cy+R*1.15*len],36,.35*side,.15*side,w*.92,o);return o};
+  strip(gx,tail(1,mix(.3,1,k)));strip(gx,tail(-1,1+pull*2.6));
+  strip(gx,loop(cx,cy,R*k*br,-1,w*mix(.25,1.1,k)));strip(gx,loop(cx,cy,R*k*br,1,w*mix(.25,1.1,k)));knot(gx,cx,cy,w*mix(.6,1.1,k))}
+const say=m=>$('#msg').textContent=m,nope=m=>{say(m);tag.classList.remove('no');void tag.offsetWidth;tag.classList.add('no')};
+function tick(){const d=CFG.open-Date.now();if(d<=0){$('#cd').style.display='none';$('#ask').hidden=false;$('#tl').textContent='The day we became us?';say('DDMM');timeKey().catch(()=>{});payload().catch(()=>{});return}
+  const s=Math.ceil(d/1000);[s/86400,s/3600%24,s/60%60,s%60].forEach((v,i)=>$('#cd').children[i].firstChild.textContent=i?String(v|0).padStart(2,'0'):v|0);setTimeout(tick,1000-Date.now()%1000)}
+gift.addEventListener('pointerdown',e=>{drag={y:e.clientY};try{gift.setPointerCapture(e.pointerId)}catch{}});
+gift.addEventListener('pointermove',e=>{if(drag)pull=clamp((e.clientY-drag.y)/(H*.42),0,.13)});
+const drop=()=>{if(!drag)return;drag=null;if(pull>.02&&!busy)nope(CFG.open>Date.now()?'Not yet. Be patient.':'Password first.')};
+gift.addEventListener('pointerup',drop);gift.addEventListener('pointercancel',drop);tag.addEventListener('pointerdown',e=>e.stopPropagation());
+/* فك القفل: مفتاح الوقت بيطلع للعلن أول ثانية في 2027، ومعاه الباسورد */
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),wait=ms=>new Promise(r=>setTimeout(r,ms));
+const once=f=>{let p;return()=>p||(p=f().catch(e=>{p=null;throw e}))};
+const lib=once(()=>new Promise((ok,no)=>{const s=document.createElement('script');s.src='time.js';s.onload=ok;s.onerror=no;document.head.append(s)}));
+const timeKey=once(async()=>{await lib();let e;for(let i=0;i<4;i++){try{return await window.__tl(CFG.tl)}catch(x){e=x;await wait(1500)}}throw e});
+const payload=once(async()=>{const r=await fetch('gift.bin');if(!r.ok)throw Error(r.status);return new Uint8Array(await r.arrayBuffer())});
+const dec=(k,d)=>crypto.subtle.decrypt({name:'AES-GCM',iv:d.subarray(0,12)},k,d.subarray(12));
+async function open(v){
+  let k1,data;try{[k1,data]=await Promise.all([timeKey(),payload()])}catch(e){nope(/early/i.test(e&&e.message)?'Not yet. Be patient.':'Check your internet, then try again.');return false}
+  const pk=await crypto.subtle.importKey('raw',new TextEncoder().encode(v),'PBKDF2',false,['deriveBits']);
+  const k2=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(CFG.salt),iterations:CFG.iter},pk,256));
+  const j=new Uint8Array(64);j.set(k1);j.set(k2,32);const key=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',j),'AES-GCM',false,['decrypt']);
+  try{await dec(key,b64(CFG.check))}catch{nope('Not that one. Try again.');return false}
+  const p=new Uint8Array(await dec(key,data)),n=new DataView(p.buffer).getUint32(0,true),m=JSON.parse(new TextDecoder().decode(p.subarray(4,4+n)));
+  let o=4+n;const u=m.imgs.map(i=>{const b=URL.createObjectURL(new Blob([p.subarray(o,o+i.len)],{type:i.type}));o+=i.len;return b});
+  const html=m.html.replace(/@@IMG(\d+)@@/g,(_,i)=>u[i]);gone=true;document.open();document.write(html);document.close();return true}
+$('#pw').addEventListener('input',async e=>{const el=e.target,v=el.value.replace(/\D/g,'');el.value=v;if(v.length<4||busy)return;busy=true;el.disabled=true;say('Opening...');
+  let ok=false;try{ok=await open(v)}catch(x){console.error(x);nope('Something went wrong. Try again.')}if(!ok){busy=false;el.disabled=false;el.value='';el.focus()}});
+addEventListener('resize',()=>gone||size());size();tick();requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
